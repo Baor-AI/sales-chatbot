@@ -1,14 +1,14 @@
-# 🛍️ TechStyle Sales Chatbot
+# TechStyle Sales Chatbot
 
 Chatbot tư vấn bán hàng tự động sử dụng **Claude AI**, xây dựng bằng **Python + FastAPI**.
 
-## 🚀 Tính năng
+## Tính năng
 - Tư vấn sản phẩm thông minh bằng tiếng Việt
 - Giao diện chat đẹp, chạy trên trình duyệt
 - Nhớ lịch sử hội thoại trong phiên
 - Dễ dàng thêm/sửa sản phẩm qua file JSON
 
-## 🛠️ Cài đặt (Windows + VSCode)
+## Cài đặt (Windows + VSCode)
 
 ### Bước 1: Cài Python
 Tải tại https://python.org (chọn Python 3.10+, tick "Add to PATH")
@@ -45,7 +45,7 @@ python main.py
 ### Bước 7: Mở trình duyệt
 Truy cập: **http://localhost:8000**
 
-## 📦 Thêm sản phẩm
+## Thêm sản phẩm
 Chỉnh sửa file `products.json`, thêm sản phẩm theo định dạng:
 ```json
 {
@@ -55,7 +55,7 @@ Chỉnh sửa file `products.json`, thêm sản phẩm theo định dạng:
 }
 ```
 
-## 🏗️ Kiến trúc
+## Kiến trúc
 ```
 index.html  →  FastAPI (main.py)  →  Claude API
                     ↓
