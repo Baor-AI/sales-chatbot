@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Tai nghe Bluetooth Pro X1",
+    "price": 899000,
+    "description": "Chống ồn ANC, pin 30h, kết nối đa thiết bị, màu đen/trắng"
+  },
+  {
+    "name": "Loa mini không dây Bass 360",
+    "price": 650000,
+    "description": "Chống nước IPX7, pin 20h, âm thanh 360 độ, có đèn LED"
+  },
+  {
+    "name": "Sạc dự phòng UltraCharge 20000mAh",
+    "price": 450000,
+    "description": "Sạc nhanh 65W, 3 cổng USB, màn hình hiển thị pin, nhỏ gọn"
+  },
+  {
+    "name": "Đồng hồ thông minh FitPro S3",
+    "price": 1290000,
+    "description": "Theo dõi sức khỏe 24/7, GPS, chống nước 50m, pin 7 ngày"
+  },
+  {
+    "name": "Cáp sạc nhanh MagLink 3-in-1",
+    "price": 199000,
+    "description": "Tương thích Type-C, Lightning, Micro USB, dài 1.2m, bọc dù"
+  },
+  {
+    "name": "Giá đỡ điện thoại FlexArm",
+    "price": 149000,
+    "description": "Xoay 360 độ, kẹp đa năng, phù hợp mọi loại điện thoại"
+  }
+]
