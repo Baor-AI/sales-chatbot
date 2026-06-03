@@ -1,6 +1,6 @@
 # TechStyle Sales Chatbot
 
-Chatbot tư vấn bán hàng tự động sử dụng **Claude AI**, xây dựng bằng **Python + FastAPI**.
+Chatbot tư vấn bán hàng tự động sử dụng key của **Claude AI**, xây dựng bằng **Python + FastAPI**.
 
 ## Tính năng
 - Tư vấn sản phẩm thông minh bằng tiếng Việt
